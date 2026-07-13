@@ -1,0 +1,734 @@
+[{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"np_1darray[Any] | ExtensionArray | Categorical\" cannot be assigned to parameter \"y_true\" of type \"MatrixLike | ArrayLike\" in function \"mean_absolute_error\"\n  Type \"np_1darray[Any] | ExtensionArray | Categorical\" is not assignable to type \"MatrixLike | ArrayLike\"\n    Type \"ExtensionArray\" is not assignable to type \"MatrixLike | ArrayLike\"\n      \"ExtensionArray\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"ExtensionArray\" is not assignable to \"DataFrame\"\n      \"ExtensionArray\" is not assignable to \"spmatrix\"\n      \"ExtensionArray\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"ExtensionArray\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n  ...",
+	"source": "Pylance",
+	"startLineNumber": 389,
+	"startColumn": 32,
+	"endLineNumber": 389,
+	"endColumn": 43,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"np_1darray[Any] | ExtensionArray | Categorical\" cannot be assigned to parameter \"y_true\" of type \"MatrixLike | ArrayLike\" in function \"mean_squared_error\"\n  Type \"np_1darray[Any] | ExtensionArray | Categorical\" is not assignable to type \"MatrixLike | ArrayLike\"\n    Type \"ExtensionArray\" is not assignable to type \"MatrixLike | ArrayLike\"\n      \"ExtensionArray\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"ExtensionArray\" is not assignable to \"DataFrame\"\n      \"ExtensionArray\" is not assignable to \"spmatrix\"\n      \"ExtensionArray\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"ExtensionArray\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n  ...",
+	"source": "Pylance",
+	"startLineNumber": 390,
+	"startColumn": 39,
+	"endLineNumber": 390,
+	"endColumn": 50,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportOperatorIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportOperatorIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Operator \"+\" not supported for types \"np_1darray[Any] | ExtensionArray | Categorical\" and \"float\"\n  Operator \"+\" not supported for types \"ExtensionArray\" and \"float\"\n  Operator \"+\" not supported for types \"Categorical\" and \"float\"",
+	"source": "Pylance",
+	"startLineNumber": 391,
+	"startColumn": 58,
+	"endLineNumber": 391,
+	"endColumn": 78,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"np_1darray[Any] | ExtensionArray | Categorical\" cannot be assigned to parameter \"y_true\" of type \"MatrixLike | ArrayLike\" in function \"mean_absolute_error\"\n  Type \"np_1darray[Any] | ExtensionArray | Categorical\" is not assignable to type \"MatrixLike | ArrayLike\"\n    Type \"ExtensionArray\" is not assignable to type \"MatrixLike | ArrayLike\"\n      \"ExtensionArray\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"ExtensionArray\" is not assignable to \"DataFrame\"\n      \"ExtensionArray\" is not assignable to \"spmatrix\"\n      \"ExtensionArray\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"ExtensionArray\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n  ...",
+	"source": "Pylance",
+	"startLineNumber": 409,
+	"startColumn": 32,
+	"endLineNumber": 409,
+	"endColumn": 41,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"np_1darray[Any] | ExtensionArray | Categorical\" cannot be assigned to parameter \"y_true\" of type \"MatrixLike | ArrayLike\" in function \"mean_squared_error\"\n  Type \"np_1darray[Any] | ExtensionArray | Categorical\" is not assignable to type \"MatrixLike | ArrayLike\"\n    Type \"ExtensionArray\" is not assignable to type \"MatrixLike | ArrayLike\"\n      \"ExtensionArray\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"ExtensionArray\" is not assignable to \"DataFrame\"\n      \"ExtensionArray\" is not assignable to \"spmatrix\"\n      \"ExtensionArray\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"ExtensionArray\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n  ...",
+	"source": "Pylance",
+	"startLineNumber": 410,
+	"startColumn": 39,
+	"endLineNumber": 410,
+	"endColumn": 48,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportOperatorIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportOperatorIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Operator \"+\" not supported for types \"np_1darray[Any] | ExtensionArray | Categorical\" and \"float\"\n  Operator \"+\" not supported for types \"ExtensionArray\" and \"float\"\n  Operator \"+\" not supported for types \"Categorical\" and \"float\"",
+	"source": "Pylance",
+	"startLineNumber": 411,
+	"startColumn": 54,
+	"endLineNumber": 411,
+	"endColumn": 72,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportCallIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportCallIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "No overloads for \"__getitem__\" match the provided arguments",
+	"source": "Pylance",
+	"startLineNumber": 538,
+	"startColumn": 19,
+	"endLineNumber": 538,
+	"endColumn": 47,
+	"relatedInformation": [
+		{
+			"startLineNumber": 638,
+			"startColumn": 9,
+			"endLineNumber": 638,
+			"endColumn": 20,
+			"message": "Overload 2 is the closest match",
+			"resource": "/c:/Users/Owner/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/bundled/stubs/pandas/core/indexes/base.pyi"
+		}
+	],
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"intp\" cannot be assigned to parameter \"idx\" of type \"int | tuple[np_ndarray_anyint[tuple[Any, ...]], ...]\" in function \"__getitem__\"\n  Type \"intp\" is not assignable to type \"int | tuple[np_ndarray_anyint[tuple[Any, ...]], ...]\"\n    \"signedinteger[_NBitIntP]\" is not assignable to \"int\"\n    \"signedinteger[_NBitIntP]\" is not assignable to \"tuple[np_ndarray_anyint[tuple[Any, ...]], ...]\"",
+	"source": "Pylance",
+	"startLineNumber": 538,
+	"startColumn": 19,
+	"endLineNumber": 538,
+	"endColumn": 47,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" cannot be assigned to parameter \"overwrite\" of type \"bool\" in function \"update_layout\"\n  Type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" is not assignable to type \"bool\"\n    \"str\" is not assignable to \"bool\"",
+	"source": "Pylance",
+	"startLineNumber": 633,
+	"startColumn": 29,
+	"endLineNumber": 633,
+	"endColumn": 42,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportCallIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportCallIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "No overloads for \"to_datetime\" match the provided arguments",
+	"source": "Pylance",
+	"startLineNumber": 640,
+	"startColumn": 41,
+	"endLineNumber": 640,
+	"endColumn": 66,
+	"relatedInformation": [
+		{
+			"startLineNumber": 101,
+			"startColumn": 5,
+			"endLineNumber": 101,
+			"endColumn": 16,
+			"message": "Overload 4 is the closest match",
+			"resource": "/c:/Users/Owner/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/bundled/stubs/pandas/core/tools/datetimes.pyi"
+		}
+	],
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"np_1darray[Any] | ExtensionArray | Categorical | None\" cannot be assigned to parameter \"arg\" of type \"Sequence[float | date] | list[str] | tuple[float | str | date, ...] | np_ndarray_dt[tuple[Any, ...]] | np_ndarray_str[tuple[Any, ...]] | np_ndarray_anyint[tuple[Any, ...]] | np_ndarray_float[tuple[Any, ...]] | Index[Any] | ExtensionArray\" in function \"to_datetime\"\n  Type \"np_1darray[Any] | ExtensionArray | Categorical | None\" is not assignable to type \"Sequence[float | date] | list[str] | tuple[float | str | date, ...] | np_ndarray_dt[tuple[Any, ...]] | np_ndarray_str[tuple[Any, ...]] | np_ndarray_anyint[tuple[Any, ...]] | np_ndarray_float[tuple[Any, ...]] | Index[Any] | ExtensionArray\"\n    Type \"None\" is not assignable to type \"Sequence[float | date] | list[str] | tuple[float | str | date, ...] | np_ndarray_dt[tuple[Any, ...]] | np_ndarray_str[tuple[Any, ...]] | np_ndarray_anyint[tuple[Any, ...]] | np_ndarray_float[tuple[Any, ...]] | Index[Any] | ExtensionArray\"\n      \"None\" is not assignable to \"Sequence[float | date]\"\n      \"None\" is not assignable to \"list[str]\"\n      \"None\" is not assignable to \"tuple[float | str | date, ...]\"\n      \"None\" is not assignable to \"ndarray[tuple[Any, ...], dtype[datetime64[date | int | None]]]\"\n      \"None\" is not assignable to \"ndarray[tuple[Any, ...], dtype[str_]]\"\n      \"None\" is not assignable to \"ndarray[tuple[Any, ...], dtype[integer[Any]]]\"\n  ...",
+	"source": "Pylance",
+	"startLineNumber": 640,
+	"startColumn": 56,
+	"endLineNumber": 640,
+	"endColumn": 65,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportCallIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportCallIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "No overloads for \"to_datetime\" match the provided arguments",
+	"source": "Pylance",
+	"startLineNumber": 642,
+	"startColumn": 41,
+	"endLineNumber": 642,
+	"endColumn": 66,
+	"relatedInformation": [
+		{
+			"startLineNumber": 101,
+			"startColumn": 5,
+			"endLineNumber": 101,
+			"endColumn": 16,
+			"message": "Overload 4 is the closest match",
+			"resource": "/c:/Users/Owner/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/bundled/stubs/pandas/core/tools/datetimes.pyi"
+		}
+	],
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"np_1darray[Any] | ExtensionArray | Categorical | None\" cannot be assigned to parameter \"arg\" of type \"Sequence[float | date] | list[str] | tuple[float | str | date, ...] | np_ndarray_dt[tuple[Any, ...]] | np_ndarray_str[tuple[Any, ...]] | np_ndarray_anyint[tuple[Any, ...]] | np_ndarray_float[tuple[Any, ...]] | Index[Any] | ExtensionArray\" in function \"to_datetime\"\n  Type \"np_1darray[Any] | ExtensionArray | Categorical | None\" is not assignable to type \"Sequence[float | date] | list[str] | tuple[float | str | date, ...] | np_ndarray_dt[tuple[Any, ...]] | np_ndarray_str[tuple[Any, ...]] | np_ndarray_anyint[tuple[Any, ...]] | np_ndarray_float[tuple[Any, ...]] | Index[Any] | ExtensionArray\"\n    Type \"None\" is not assignable to type \"Sequence[float | date] | list[str] | tuple[float | str | date, ...] | np_ndarray_dt[tuple[Any, ...]] | np_ndarray_str[tuple[Any, ...]] | np_ndarray_anyint[tuple[Any, ...]] | np_ndarray_float[tuple[Any, ...]] | Index[Any] | ExtensionArray\"\n      \"None\" is not assignable to \"Sequence[float | date]\"\n      \"None\" is not assignable to \"list[str]\"\n      \"None\" is not assignable to \"tuple[float | str | date, ...]\"\n      \"None\" is not assignable to \"ndarray[tuple[Any, ...], dtype[datetime64[date | int | None]]]\"\n      \"None\" is not assignable to \"ndarray[tuple[Any, ...], dtype[str_]]\"\n      \"None\" is not assignable to \"ndarray[tuple[Any, ...], dtype[integer[Any]]]\"\n  ...",
+	"source": "Pylance",
+	"startLineNumber": 642,
+	"startColumn": 56,
+	"endLineNumber": 642,
+	"endColumn": 65,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportCallIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportCallIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "No overloads for \"to_datetime\" match the provided arguments",
+	"source": "Pylance",
+	"startLineNumber": 645,
+	"startColumn": 37,
+	"endLineNumber": 645,
+	"endColumn": 62,
+	"relatedInformation": [
+		{
+			"startLineNumber": 101,
+			"startColumn": 5,
+			"endLineNumber": 101,
+			"endColumn": 16,
+			"message": "Overload 4 is the closest match",
+			"resource": "/c:/Users/Owner/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/bundled/stubs/pandas/core/tools/datetimes.pyi"
+		}
+	],
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"np_1darray[Any] | ExtensionArray | Categorical | None\" cannot be assigned to parameter \"arg\" of type \"Sequence[float | date] | list[str] | tuple[float | str | date, ...] | np_ndarray_dt[tuple[Any, ...]] | np_ndarray_str[tuple[Any, ...]] | np_ndarray_anyint[tuple[Any, ...]] | np_ndarray_float[tuple[Any, ...]] | Index[Any] | ExtensionArray\" in function \"to_datetime\"\n  Type \"np_1darray[Any] | ExtensionArray | Categorical | None\" is not assignable to type \"Sequence[float | date] | list[str] | tuple[float | str | date, ...] | np_ndarray_dt[tuple[Any, ...]] | np_ndarray_str[tuple[Any, ...]] | np_ndarray_anyint[tuple[Any, ...]] | np_ndarray_float[tuple[Any, ...]] | Index[Any] | ExtensionArray\"\n    Type \"None\" is not assignable to type \"Sequence[float | date] | list[str] | tuple[float | str | date, ...] | np_ndarray_dt[tuple[Any, ...]] | np_ndarray_str[tuple[Any, ...]] | np_ndarray_anyint[tuple[Any, ...]] | np_ndarray_float[tuple[Any, ...]] | Index[Any] | ExtensionArray\"\n      \"None\" is not assignable to \"Sequence[float | date]\"\n      \"None\" is not assignable to \"list[str]\"\n      \"None\" is not assignable to \"tuple[float | str | date, ...]\"\n      \"None\" is not assignable to \"ndarray[tuple[Any, ...], dtype[datetime64[date | int | None]]]\"\n      \"None\" is not assignable to \"ndarray[tuple[Any, ...], dtype[str_]]\"\n      \"None\" is not assignable to \"ndarray[tuple[Any, ...], dtype[integer[Any]]]\"\n  ...",
+	"source": "Pylance",
+	"startLineNumber": 645,
+	"startColumn": 52,
+	"endLineNumber": 645,
+	"endColumn": 61,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" cannot be assigned to parameter \"overwrite\" of type \"bool\" in function \"update_layout\"\n  Type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" is not assignable to type \"bool\"\n    \"str\" is not assignable to \"bool\"",
+	"source": "Pylance",
+	"startLineNumber": 647,
+	"startColumn": 34,
+	"endLineNumber": 647,
+	"endColumn": 47,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" cannot be assigned to parameter \"overwrite\" of type \"bool\" in function \"update_layout\"\n  Type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" is not assignable to type \"bool\"\n    \"str\" is not assignable to \"bool\"",
+	"source": "Pylance",
+	"startLineNumber": 705,
+	"startColumn": 35,
+	"endLineNumber": 705,
+	"endColumn": 48,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" cannot be assigned to parameter \"overwrite\" of type \"bool\" in function \"update_layout\"\n  Type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" is not assignable to type \"bool\"\n    \"str\" is not assignable to \"bool\"",
+	"source": "Pylance",
+	"startLineNumber": 730,
+	"startColumn": 33,
+	"endLineNumber": 730,
+	"endColumn": 46,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"Literal[3]\" cannot be assigned to parameter \"row\" of type \"str\" in function \"add_hline\"\n  \"Literal[3]\" is not assignable to \"str\"",
+	"source": "Pylance",
+	"startLineNumber": 762,
+	"startColumn": 59,
+	"endLineNumber": 762,
+	"endColumn": 60,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"Literal[1]\" cannot be assigned to parameter \"col\" of type \"str\" in function \"add_hline\"\n  \"Literal[1]\" is not assignable to \"str\"",
+	"source": "Pylance",
+	"startLineNumber": 762,
+	"startColumn": 66,
+	"endLineNumber": 762,
+	"endColumn": 67,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" cannot be assigned to parameter \"overwrite\" of type \"bool\" in function \"update_layout\"\n  Type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" is not assignable to type \"bool\"\n    \"str\" is not assignable to \"bool\"",
+	"source": "Pylance",
+	"startLineNumber": 787,
+	"startColumn": 37,
+	"endLineNumber": 787,
+	"endColumn": 50,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" cannot be assigned to parameter \"overwrite\" of type \"bool\" in function \"update_layout\"\n  Type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" is not assignable to type \"bool\"\n    \"str\" is not assignable to \"bool\"",
+	"source": "Pylance",
+	"startLineNumber": 855,
+	"startColumn": 33,
+	"endLineNumber": 855,
+	"endColumn": 46,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" cannot be assigned to parameter \"overwrite\" of type \"bool\" in function \"update_layout\"\n  Type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" is not assignable to type \"bool\"\n    \"str\" is not assignable to \"bool\"",
+	"source": "Pylance",
+	"startLineNumber": 869,
+	"startColumn": 32,
+	"endLineNumber": 869,
+	"endColumn": 103,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportCallIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportCallIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "No overloads for \"__init__\" match the provided arguments\n  Argument types: (Literal['Horizon (days)'], **str | dict[str, str | int] | dict[str, str | int | dict[str, int]])",
+	"source": "Pylance",
+	"startLineNumber": 871,
+	"startColumn": 37,
+	"endLineNumber": 871,
+	"endColumn": 91,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportCallIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportCallIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument expression after ** must be a mapping with a \"str\" key type",
+	"source": "Pylance",
+	"startLineNumber": 871,
+	"startColumn": 68,
+	"endLineNumber": 871,
+	"endColumn": 90,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportCallIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportCallIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "No overloads for \"__init__\" match the provided arguments\n  Argument types: (Literal['MAE (children)'], **str | dict[str, str | int] | dict[str, str | int | dict[str, int]])",
+	"source": "Pylance",
+	"startLineNumber": 872,
+	"startColumn": 37,
+	"endLineNumber": 872,
+	"endColumn": 91,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportCallIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportCallIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument expression after ** must be a mapping with a \"str\" key type",
+	"source": "Pylance",
+	"startLineNumber": 872,
+	"startColumn": 68,
+	"endLineNumber": 872,
+	"endColumn": 90,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" cannot be assigned to parameter \"overwrite\" of type \"bool\" in function \"update_layout\"\n  Type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" is not assignable to type \"bool\"\n    \"str\" is not assignable to \"bool\"",
+	"source": "Pylance",
+	"startLineNumber": 903,
+	"startColumn": 32,
+	"endLineNumber": 903,
+	"endColumn": 45,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportAttributeAccessIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportAttributeAccessIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Cannot access attribute \"dayofweek\" for class \"Index[Any]\"\n  Attribute \"dayofweek\" is unknown",
+	"source": "Pylance",
+	"startLineNumber": 958,
+	"startColumn": 49,
+	"endLineNumber": 958,
+	"endColumn": 58,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" cannot be assigned to parameter \"overwrite\" of type \"bool\" in function \"update_layout\"\n  Type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" is not assignable to type \"bool\"\n    \"str\" is not assignable to \"bool\"",
+	"source": "Pylance",
+	"startLineNumber": 982,
+	"startColumn": 33,
+	"endLineNumber": 982,
+	"endColumn": 46,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportArgumentType",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportArgumentType.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument of type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" cannot be assigned to parameter \"overwrite\" of type \"bool\" in function \"update_layout\"\n  Type \"str | dict[str, str | int] | dict[str, str | int | dict[str, int]]\" is not assignable to type \"bool\"\n    \"str\" is not assignable to \"bool\"",
+	"source": "Pylance",
+	"startLineNumber": 993,
+	"startColumn": 32,
+	"endLineNumber": 993,
+	"endColumn": 88,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportCallIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportCallIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "No overloads for \"__init__\" match the provided arguments\n  Argument types: (Literal[45], **str | dict[str, str | int] | dict[str, str | int | dict[str, int]])",
+	"source": "Pylance",
+	"startLineNumber": 996,
+	"startColumn": 37,
+	"endLineNumber": 996,
+	"endColumn": 81,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/Owner/Desktop/intership/project 2/3/app.py",
+	"owner": "Pylance2",
+	"code": {
+		"value": "reportCallIssue",
+		"target": {
+			"$mid": 1,
+			"path": "/microsoft/pylance-release/blob/main/docs/diagnostics/reportCallIssue.md",
+			"scheme": "https",
+			"authority": "github.com"
+		}
+	},
+	"severity": 8,
+	"message": "Argument expression after ** must be a mapping with a \"str\" key type",
+	"source": "Pylance",
+	"startLineNumber": 996,
+	"startColumn": 58,
+	"endLineNumber": 996,
+	"endColumn": 80,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+}]
